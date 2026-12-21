@@ -1,6 +1,6 @@
 # Milling tool wear: from sensor signals to a tool-change decision
 
-A one-day project that predicts flank wear on face-milling inserts from signals a machine
+A project that predicts flank wear on face-milling inserts from signals a machine
 already produces. It then tests whether that prediction makes better **tool-change decisions**
 than a fixed tool life.
 
